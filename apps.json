@@ -1,0 +1,33 @@
+{
+  "apps": [
+    {
+      "id": "pocket-kaiju",
+      "name": "Pocket Kaiju",
+      "line": "Small 3D characters who live on your home screen",
+      "repo": "Om-Shinde/pocket-kaiju",
+      "package": "com.pocketkaiju",
+      "page": "https://om-shinde.github.io/pocket-kaiju/",
+      "art": "https://om-shinde.github.io/app-shelf/art/pocket-kaiju.webp",
+      "colour": "#14807C"
+    },
+    {
+      "id": "divya",
+      "name": "Divya",
+      "line": "Ram, Krishna, Hanuman and Shiv on your home screen",
+      "repo": "Om-Shinde/divya",
+      "package": "com.divya.wallpaper",
+      "page": "https://om-shinde.github.io/divya/",
+      "art": "https://om-shinde.github.io/app-shelf/art/divya.webp",
+      "colour": "#5B3E9E"
+    },
+    {
+      "id": "app-shelf",
+      "name": "App Shelf",
+      "line": "This app",
+      "repo": "Om-Shinde/app-shelf",
+      "package": "com.appshelf",
+      "page": "https://om-shinde.github.io/app-shelf/",
+      "colour": "#16232B"
+    }
+  ]
+}
